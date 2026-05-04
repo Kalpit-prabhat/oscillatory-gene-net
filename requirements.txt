@@ -1,0 +1,4 @@
+gillespy2
+numpy
+scipy
+matplotlib
